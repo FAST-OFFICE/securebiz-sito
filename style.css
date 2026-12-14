@@ -1,1 +1,41 @@
 *{box-sizing:border-box}html{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#20242c;background:#fff;line-height:1.6}body{margin:0}.wrap{max-width:1080px;margin:auto;padding:0 24px}header{border-bottom:1px solid #d5d9e0}.brand{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:24px;padding-bottom:20px}.brand img{width:min(360px,100%);height:auto;display:block}.brand p{text-align:right;color:#852626}nav{display:flex;flex-wrap:wrap;gap:10px 24px;padding:12px 0}a{color:#172b66;text-underline-offset:3px}nav a{font-weight:600}main{padding-top:32px!important;padding-bottom:48px!important}.hero{background:#f2f4f8;border-left:5px solid #852626;padding:clamp(20px,4vw,48px)}h1,h2{color:#18285e;line-height:1.2}h1{font-size:clamp(2rem,4vw,3rem);margin:0 0 16px}h2{font-size:1.5rem;margin-top:24px}.eyebrow{color:#852626;font-weight:700}.lead{font-size:1.25rem}.actions{display:flex;flex-wrap:wrap;gap:12px}.actions a{padding:10px 14px;background:#18285e;color:white;border-radius:4px}section{margin-bottom:32px}section p,article p{max-width:85ch}.logos{display:flex;flex-wrap:wrap;align-items:center;gap:28px}.logos img{max-width:150px;max-height:90px;object-fit:contain}.photo,video{display:block;width:100%;max-width:800px;height:auto}footer{background:#f2f4f8;padding:22px 0}.notice{border-left:4px solid #852626;padding:12px;background:#f5f5f5}.skip{position:absolute;left:-10000px}.skip:focus{left:10px;top:10px;background:white;padding:10px}a:focus-visible{outline:3px solid #852626;outline-offset:3px}@media(max-width:600px){.brand{align-items:flex-start;flex-direction:column;gap:6px}.brand p{text-align:left;margin:0}.wrap{padding-left:16px;padding-right:16px}.logos img{max-width:115px}nav{gap:8px 16px}}
+/* SecureBiz 2024 - impostazione grafica della locandina originale */
+:root{--wine:#a34154;--red:#9a1515;--navy:#101568}
+html{font-family:"Century Gothic","Trebuchet MS",Arial,sans-serif;color:#151515;line-height:1.45}
+body{border-top:12px solid var(--wine)}
+.wrap{max-width:1180px}
+header{border-bottom:3px solid var(--wine)}
+nav{justify-content:center;gap:12px 30px}
+nav a{color:var(--red);font-weight:500;text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1,h2{color:var(--navy);font-weight:500}
+.brand p{color:var(--red)}
+.opening-video{max-width:1180px;margin:0 auto;background:#fff}
+.opening-video video{max-width:none;width:100%;height:auto;display:block}
+.home main{padding-top:24px!important}
+.event-heading{text-align:center}
+.event-brand{display:grid;grid-template-columns:1fr 2.8fr 1fr;align-items:center;gap:clamp(8px,4vw,48px)}
+.event-brand img{display:block;width:100%;height:auto;max-height:180px;object-fit:contain}
+.event-brand a:first-child img,.event-brand a:last-child img{max-height:100px}
+.venue,.event-date,.lead,.archive-note{max-width:none!important;margin:6px auto}
+.event-date{color:var(--red);font-size:clamp(1rem,2vw,1.3rem)}
+.event-heading h1{font-size:clamp(1.35rem,3.2vw,2.4rem);letter-spacing:.045em;margin:24px 0 2px}
+.event-heading .lead{color:var(--navy);letter-spacing:.025em}
+.archive-note{color:#555;font-size:.9rem}
+.actions{justify-content:center;margin-top:20px}
+.actions a{background:transparent;color:var(--red);border:1px solid var(--wine);border-radius:0;text-decoration:none}
+.actions a:hover{background:var(--wine);color:#fff}
+.programme{text-align:center;margin:36px 0}
+.programme h2{color:#151515;text-decoration:underline;font-size:clamp(1.05rem,2vw,1.4rem);font-weight:600;margin-bottom:20px}
+.programme p{max-width:none;margin:0 auto}
+.opening-talks{margin-bottom:20px}
+.session-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+.session h3{font-size:1.05rem;font-weight:600;margin:8px 0 12px}
+.session p.speaker{color:var(--red);margin-top:14px;font-weight:500}
+.session-end{margin-top:20px!important;font-weight:600}
+.partners h2{color:#151515;font-size:1.1rem;text-align:center}
+.logos{justify-content:center}
+.partners .logos img{max-width:185px;max-height:105px}
+.city-banner img{display:block;width:100%;height:clamp(100px,18vw,220px);object-fit:cover}
+footer{background:#fff;border-top:5px solid var(--wine);text-align:center}
+@media(max-width:640px){body{border-top-width:7px}.session-grid{grid-template-columns:1fr;gap:20px}.event-brand{grid-template-columns:1fr 2.5fr 1fr;gap:8px}.event-brand img{max-height:100px}.partners .logos img{max-width:120px;max-height:80px}}
