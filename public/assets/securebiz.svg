@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180 325 1190 355" role="img" aria-labelledby="logo-title">
+<title id="logo-title">SecureBiz — Security Solutions</title>
+<g fill="none" stroke="#27516c" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"><path d="M329 352 Q259 392 198 405 L198 454 C198 539 248 614 329 653 C410 614 454 539 454 454 L454 405 Q391 389 329 352 Z"/></g>
+<path fill="#27516c" fill-rule="evenodd" d="M329 435 a55 55 0 1 1 0 110 a55 55 0 1 1 0 -110 Z M350 454 a15 15 0 1 1 0 30 a15 15 0 1 1 0 -30 Z"/>
+<g fill="none" stroke="#202423" stroke-linecap="round" stroke-linejoin="round" stroke-width="15">
+<path d="M580 412 C565 399 542 398 529 409 C513 423 520 443 536 450 L563 460 C584 468 589 485 577 497 C562 514 535 512 520 495"/>
+<path d="M680 404 H621 V508 H681 M622 454 H672"/>
+<path d="M786 415 C770 399 740 400 725 416 C705 435 702 470 717 491 C735 514 767 515 787 494"/>
+<path d="M819 404 V471 C819 495 832 508 855 508 C878 508 891 494 891 471 V404"/>
+<path d="M933 508 V404 H961 C982 404 995 416 995 433 C995 450 980 461 961 461 H933 M957 461 L997 508"/>
+<path d="M1097 404 H1037 V508 H1097 M1038 454 H1089"/>
+<path d="M1135 508 V404 H1168 C1191 404 1200 416 1200 430 C1200 445 1186 454 1167 454 H1135 M1168 454 C1190 454 1205 464 1205 482 C1205 499 1191 508 1168 508 H1135"/>
+<path d="M1243 404 V508"/>
+<path d="M1283 404 H1353 L1283 508 H1354"/>
+</g>
+<g transform="translate(516 553)" fill="none" stroke="#202423" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(0.00 0)" d="M32 5 C25 -1 11 -2 5 5 C-1 12 4 20 12 23 L24 27 C37 32 36 42 27 47 C19 52 6 50 0 43"/><path transform="translate(50.81 0)" d="M30 0 H0 V48 H30 M0 24 H26"/><path transform="translate(97.63 0)" d="M35 6 C17 -9 0 5 0 24 C0 43 18 57 35 42"/><path transform="translate(150.44 0)" d="M0 0 V31 C0 54 36 54 36 31 V0"/><path transform="translate(203.25 0)" d="M0 48 V0 H16 C38 0 39 26 16 26 H0 M15 26 L34 48"/><path transform="translate(254.06 0)" d="M0 0 V48"/><path transform="translate(270.88 0)" d="M0 0 H38 M19 0 V48"/><path transform="translate(325.69 0)" d="M0 0 L19 26 L38 0 M19 26 V48"/><path transform="translate(419.50 0)" d="M32 5 C25 -1 11 -2 5 5 C-1 12 4 20 12 23 L24 27 C37 32 36 42 27 47 C19 52 6 50 0 43"/><path transform="translate(470.31 0)" d="M19 0 C-6 0 -6 48 19 48 C44 48 44 0 19 0 Z"/><path transform="translate(525.13 0)" d="M0 0 V48 H30"/><path transform="translate(571.94 0)" d="M0 0 V31 C0 54 36 54 36 31 V0"/><path transform="translate(624.75 0)" d="M0 0 H38 M19 0 V48"/><path transform="translate(679.56 0)" d="M0 0 V48"/><path transform="translate(696.38 0)" d="M19 0 C-6 0 -6 48 19 48 C44 48 44 0 19 0 Z"/><path transform="translate(751.19 0)" d="M0 48 V0 L36 48 V0"/><path transform="translate(804.00 0)" d="M32 5 C25 -1 11 -2 5 5 C-1 12 4 20 12 23 L24 27 C37 32 36 42 27 47 C19 52 6 50 0 43"/></g>
+</svg>

@@ -1,10 +1,11 @@
 # securebiz-sito
 
-Archivio storico SecureBiz 2024. Sito HTML5 responsive senza build o dipendenze JavaScript. Tutti i file web risiedono in `public/`; il contenuto è pubblicato automaticamente nella root di www.securebiz.it da GitHub Pages tramite `.github/workflows/pages.yml`.
+Sito SecureBiz Security Solutions e archivio storico del convegno SecureBiz 2024. GitHub Pages pubblica esclusivamente `public/` tramite `.github/workflows/pages.yml`.
 
-- Conservati immagini, quattro video desktop, due PDF originali e contenuti del programma.
-- Eliminati Adobe Edge Animate, jQuery, redirect user-agent, banner non funzionante e mappe incorporate. Le vecchie pagine /mob/ rinviano alle pagine responsive.
-- Le iscrizioni 2024 sono storiche. Informativa evento conservata come documento storico; verificare separatamente gli obblighi privacy del sito e del provider.
-- Canonical e sitemap assumono https://www.securebiz.it/; verificare DNS, HTTPS e redirect host prima della pubblicazione.
-- I file font originali non sono redistribuiti; utilizzato font di sistema. Archivio ZIP originale da conservare separatamente.
-- Test locale: `python -m http.server 8000 --bind 127.0.0.1 --directory public` dalla radice del repository.
+- La homepage presenta i servizi di implementazione, monitoraggio e supporto. Il nuovo marchio vettoriale è in `public/assets/securebiz.svg`.
+- Tutte le pagine e risorse del convegno sono conservate sotto `public/2024/`; il logo storico e il CSS non sono più utilizzati dalla home servizi.
+- Le vecchie pagine e le pagine mobili sono redirect HTML con canonical e meta refresh istantaneo, più JavaScript per conservare query e frammento. GitHub Pages non consente codici HTTP 301/302 personalizzati.
+- I vecchi URL diretti dei PDF e dei quattro video sono conservati come copie identiche per compatibilità.
+- Solo sulla homepage il JavaScript rinvia a /2024/ i visitatori provenienti da confassociazioni.eu, onif.it, andrealazzarotto.com, massimochirivi.net, linkedin.com e lnkd.in (host e sottodomini). Se il browser non trasmette il referrer, resta sulla homepage commerciale. LinkedIn non sempre trasmette il percorso del singolo post; la regola per dominio copre il post storico ma anche altri accessi da LinkedIn. Per un link commerciale esplicito usare https://www.securebiz.it/?servizi=1. Non vengono memorizzati cookie, referrer o dati per questa regola.
+- Non sono stati aggiunti moduli o strumenti di tracciamento alla nuova home. La vecchia informativa privacy appartiene al convegno; verificare separatamente l'informativa del sito commerciale.
+- Test locale: `python -m http.server 8000 --bind 127.0.0.1 --directory public`.
