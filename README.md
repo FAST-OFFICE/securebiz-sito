@@ -2,7 +2,7 @@
 
 Sito SecureBiz Security Solutions e archivio storico del convegno SecureBiz 2024. GitHub Pages pubblica esclusivamente `public/` tramite `.github/workflows/pages.yml`.
 
-- La homepage presenta i servizi di implementazione, monitoraggio e supporto. Il nuovo marchio vettoriale è in `public/assets/securebiz.svg`.
+- La homepage presenta i servizi di implementazione, monitoraggio e supporto. Il nuovo marchio vettoriale è in `public/assets/securebiz.svg`. La palette è coordinata alla [divisione Cybersecurity di FastOffice](https://github.com/FAST-OFFICE/fastoffice-sito/blob/main/BRAND-GUIDELINES.md): blu `#365B7B`, tinta chiara `#E4EDF3`, grafite `#353A3E`. Mantenere allineati SVG, PNG di anteprima, favicon e la copia del logo nel sito Polinomio; non modificare l'identità storica del convegno.
 - Tutte le pagine e risorse del convegno sono conservate sotto `public/2024/`; il logo storico e il CSS non sono più utilizzati dalla home servizi.
 - Le vecchie pagine e le pagine mobili sono redirect HTML con canonical e meta refresh istantaneo, più JavaScript per conservare query e frammento. GitHub Pages non consente codici HTTP 301/302 personalizzati.
 - I vecchi URL diretti dei PDF e dei quattro video sono conservati come copie identiche per compatibilità.
