@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'public/**'
+      - '.github/workflows/pages.yml'
 permissions:
   contents: read
   pages: write
@@ -23,21 +24,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Configura GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Prepara i soli file web (transizione)
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p "${RUNNER_TEMP}/site"
-          if [ -d public ]; then
-            cp -a public/. "${RUNNER_TEMP}/site/"
-          else
-            cp -a 'CNAME' 'contatti.html' 'dovesiamo.html' 'favicon.svg' 'images' 'index.html' 'index2.html' 'media' 'mob' 'pdf' 'privacy.html' 'robots.txt' 'sitemap.xml' 'style.css' "${RUNNER_TEMP}/site/"
-          fi
-          test -s "${RUNNER_TEMP}/site/index.html"
-      - name: Carica artefatto
+      - name: Verifica radice web
+        run: test -s public/index.html
+      - name: Carica esclusivamente public/
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ runner.temp }}/site
+          path: ./public
       - name: Pubblica
         id: deployment
         uses: actions/deploy-pages@v4
