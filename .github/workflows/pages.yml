@@ -1,0 +1,43 @@
+name: Pubblica sito su GitHub Pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'public/**'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configura GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Prepara i soli file web (transizione)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/site"
+          if [ -d public ]; then
+            cp -a public/. "${RUNNER_TEMP}/site/"
+          else
+            cp -a 'CNAME' 'contatti.html' 'dovesiamo.html' 'favicon.svg' 'images' 'index.html' 'index2.html' 'media' 'mob' 'pdf' 'privacy.html' 'robots.txt' 'sitemap.xml' 'style.css' "${RUNNER_TEMP}/site/"
+          fi
+          test -s "${RUNNER_TEMP}/site/index.html"
+      - name: Carica artefatto
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+      - name: Pubblica
+        id: deployment
+        uses: actions/deploy-pages@v4
